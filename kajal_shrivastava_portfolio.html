@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eeeae4">
+<title>Kajal Shrivastava — Software Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eeeae4;--paper:#fffefa;--ink:#272622;--muted:#77736d;--line:#e9e5df;--accent:#a77b62;--sage:#dce1d9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif}.outer{max-width:1440px;margin:0 auto;padding:26px 34px}.site{background:var(--paper);overflow:hidden;box-shadow:0 18px 60px #4a40351a}
+header{height:86px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.logo{font-size:12px;letter-spacing:.13em;font-weight:700}.logo small{font-weight:400;color:var(--muted);letter-spacing:.08em}nav{display:flex;gap:34px}nav a,.eyebrow,.small-link{font-size:10px;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;color:var(--ink);font-weight:600}nav a:hover,.small-link:hover{color:var(--accent)}
+.hero{padding:68px 7% 76px;text-align:center}.hero .eyebrow{color:var(--accent);margin:0 0 24px}.hero h1{font-family:"Playfair Display",serif;font-weight:400;font-size:clamp(44px,6vw,78px);line-height:1.08;letter-spacing:-.04em;max-width:900px;margin:0 auto 24px}.hero h1 i{font-weight:400;color:var(--accent)}.hero-copy{font-size:14px;line-height:1.9;color:var(--muted);max-width:590px;margin:0 auto 28px}.hero-link{display:inline-block;border-bottom:1px solid #b7a99d;padding-bottom:8px;color:var(--ink);text-decoration:none;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.hero-image{margin:0 7%;height:clamp(260px,38vw,490px);position:relative;overflow:hidden;background:#d9d3cb}.hero-image:before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,#cfc7bd 0%,#e4dfd8 42%,#c5b9ae 100%)}.hero-image:after{content:"";position:absolute;width:38%;height:140%;left:32%;top:-22%;background:linear-gradient(90deg,#a69a8f,#e5ded5 50%,#a99a8e);transform:rotate(9deg);opacity:.5}.hero-image .image-caption{position:absolute;z-index:2;bottom:22px;left:26px;color:#fff;font-size:9px;letter-spacing:.17em;text-transform:uppercase}.hero-image .image-note{position:absolute;z-index:2;right:24px;bottom:22px;background:#fffefa;padding:13px 16px;font-family:"Playfair Display",serif;font-size:14px}
+.intro-strip{padding:76px 13%;text-align:center}.intro-strip .eyebrow,.section .eyebrow{color:var(--accent);margin:0 0 15px}.intro-strip h2,.section-title{font:400 clamp(32px,4vw,48px)/1.2 "Playfair Display",serif;letter-spacing:-.03em;margin:0 auto 18px}.intro-strip p{max-width:650px;margin:auto;color:var(--muted);font-size:13px;line-height:1.95}
+.section{padding:72px 9%;border-top:1px solid var(--line)}.section-top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:36px}.section-top .section-title{margin:0}.section-desc{max-width:340px;font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+.featured{display:grid;grid-template-columns:1.15fr .85fr;gap:26px}.feature-main,.feature-side{min-width:0}.art{position:relative;overflow:hidden;background:#e7e3dc;min-height:310px}.feature-main .art{height:390px}.feature-side .art{height:182px}.feature-side{display:grid;gap:26px}.art-ui{position:absolute;inset:13% 10%;background:#fffefa;border:1px solid #d8d2ca;box-shadow:0 15px 38px #443a2d17;padding:15px;display:flex;flex-direction:column;gap:10px}.bar{height:7px;background:#ded8d0;width:33%;border-radius:8px}.tiles{display:flex;gap:8px;flex:1}.tiles span{background:#f0ede7;border:1px solid #e6e1d9;flex:1}.graph{height:40%;border-bottom:1px solid #d8d2ca;background:linear-gradient(160deg,transparent 42%,#b18b72 43%,#b18b72 45%,transparent 46%),linear-gradient(18deg,transparent 62%,#b6b0a6 63%,#b6b0a6 65%,transparent 66%)}.art-code{position:absolute;inset:14% 12%;background:#303330;color:#e8e3da;padding:22px;font:11px/2 monospace;box-shadow:0 14px 30px #40372c20}.art-code b{color:#c59b7f;font-weight:400}.art-device{position:absolute;width:102px;height:145px;left:calc(50% - 51px);top:calc(50% - 72px);border:7px solid #424542;border-radius:14px;background:#f9f8f4;box-shadow:0 14px 28px #40372c25;display:grid;place-items:center}.art-device span{width:60px;height:44px;background:#dce5dd;border:1px solid #b9c7bd}.art-device i{width:8px;height:8px;background:#a77b62;border-radius:50%}
+.work-caption{padding:17px 0 0;display:flex;justify-content:space-between;gap:15px;align-items:start}.work-caption h3{font:400 21px "Playfair Display",serif;margin:0 0 7px}.work-caption p{font-size:11px;line-height:1.7;color:var(--muted);margin:0;max-width:440px}.work-caption a{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);text-decoration:none;white-space:nowrap;padding-top:5px}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:9%;align-items:center}.portrait-frame{background:#dcd6ce;padding:14px;transform:rotate(-1deg)}.portrait-inner{height:360px;position:relative;overflow:hidden;background:linear-gradient(145deg,#c9beb2,#e3ddd5)}.portrait-inner:before{content:"";position:absolute;width:36%;height:36%;left:32%;top:13%;border-radius:50%;background:#927e70;box-shadow:0 0 0 12px #d1c4b8}.portrait-inner:after{content:"";position:absolute;width:78%;height:55%;left:11%;bottom:-15%;border-radius:48% 48% 0 0;background:#77695f}.portrait-inner span{position:absolute;z-index:2;bottom:14px;left:15px;color:#fff;font-size:9px;letter-spacing:.15em;text-transform:uppercase}.split-copy .section-title{margin:0 0 22px}.split-copy p{font-size:13px;line-height:1.95;color:var(--muted);margin:0 0 16px}.skill-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.skill-list span{border:1px solid #e2ddd5;padding:9px 12px;font-size:9px;letter-spacing:.07em;color:#625e58}
+.quote{background:#e9e7e1;padding:76px 12%;text-align:center}.quote .eyebrow{color:var(--accent);margin:0 0 20px}.quote blockquote{font:400 clamp(26px,3.4vw,39px)/1.45 "Playfair Display",serif;max-width:850px;margin:0 auto}.quote p{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:24px 0 0}
+.journal{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.journal-card{border-top:1px solid #d9d3cb;padding-top:16px}.journal-card .num{font:400 28px "Playfair Display",serif;color:var(--accent)}.journal-card h3{font:400 20px "Playfair Display",serif;margin:12px 0 8px}.journal-card p{font-size:11px;line-height:1.8;color:var(--muted);margin:0}
+.contact{padding:76px 9%;text-align:center;background:#f0ede8}.contact .eyebrow{color:var(--accent)}.contact h2{font:400 clamp(34px,4.5vw,55px)/1.15 "Playfair Display",serif;margin:0 auto 17px;max-width:720px}.contact p{font-size:12px;color:var(--muted);margin:0 auto 25px}.contact a{display:inline-block;color:var(--ink);font-size:11px;letter-spacing:.13em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid #b7a99d;padding-bottom:8px}
+footer{padding:26px 7%;display:flex;justify-content:space-between;gap:18px;color:#8b857d;font-size:9px;letter-spacing:.08em;text-transform:uppercase}footer a{color:inherit;text-decoration:none;margin-left:20px}
+@media(max-width:760px){.outer{padding:0}.site{box-shadow:none}header{padding:22px 7%;height:auto;align-items:flex-start;gap:20px}nav{gap:13px;flex-wrap:wrap;justify-content:flex-end}nav a{font-size:8px}.hero{padding:58px 8% 48px}.hero-image{margin:0 5%;height:260px}.intro-strip{padding:58px 8%}.section{padding:58px 7%}.section-top{display:block}.section-desc{margin-top:15px}.featured{grid-template-columns:1fr}.feature-main .art{height:290px}.feature-side{grid-template-columns:1fr 1fr;gap:14px}.feature-side .art{height:145px}.work-caption{display:block}.work-caption a{display:inline-block;margin-top:10px}.split{grid-template-columns:1fr;gap:38px}.portrait-frame{max-width:400px;margin:auto;width:90%}.portrait-inner{height:310px}.journal{grid-template-columns:1fr;gap:26px}.quote{padding:60px 8%}footer{padding:22px 7%;flex-wrap:wrap}}
+
+/* Scroll-led, editorial project gallery */
+.work-showcase{background:#191919;color:#f7f5f1;padding:82px 9% 96px}
+.work-showcase .eyebrow{color:#c49a7d;margin:0 0 14px}
+.work-heading{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:48px}
+.work-heading h2{font:400 clamp(38px,4.5vw,56px)/1.12 "Playfair Display",serif;letter-spacing:-.035em;margin:0}
+.work-heading>p{max-width:330px;color:#aaa6a0;font-size:12px;line-height:1.9;margin:0 0 5px}
+.work-masonry{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.work-column{display:grid;gap:30px}.work-column-offset{padding-top:110px}
+.work-card{background:#222224;overflow:hidden}
+.work-visual{height:clamp(210px,27vw,355px);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.work-column-offset .work-visual{height:clamp(180px,22vw,290px)}
+.visual-scada{background:linear-gradient(135deg,#e4e0d8,#c8c3bb)}
+.visual-tasks{background:linear-gradient(140deg,#d9e0e5,#aebbc3)}
+.visual-inventory{background:linear-gradient(140deg,#d9d5cd,#bcb4a9)}
+.visual-firmware{background:linear-gradient(135deg,#343936,#171b19)}
+.screen-ui{width:78%;height:70%;background:#292d2c;border:7px solid #454947;border-radius:5px;box-shadow:0 18px 35px #24211d45;padding:13px;display:flex;flex-direction:column;gap:10px;transform:rotate(-2deg)}
+.ui-top{height:9px;width:42%;background:#a5b0a8;border-radius:5px}.ui-stats{display:flex;gap:8px;height:26%}.ui-stats i{flex:1;background:#4b5550;border:1px solid #68736c}.ui-graph{flex:1;background:linear-gradient(160deg,transparent 44%,#d28e65 45%,#d28e65 47%,transparent 48%),linear-gradient(20deg,transparent 58%,#9eb6a5 59%,#9eb6a5 61%,transparent 62%);border-bottom:1px solid #69746c}.ui-bottom{height:12%;display:flex;gap:7px}.ui-bottom i{flex:1;background:#48504c}
+.task-ui{width:76%;background:#fffefa;padding:18px 17px;box-shadow:0 18px 35px #303b4050;transform:rotate(2deg)}.task-head{height:12px;width:42%;background:#4e5e68;margin-bottom:20px}.task-line{height:35px;border-top:1px solid #e5e2dd;display:flex;align-items:center;gap:10px}.task-line i{width:10px;height:10px;border-radius:50%;background:#a77b62}.task-line b{height:6px;width:45%;background:#d9d7d2}.task-line em{height:7px;width:25px;margin-left:auto;background:#d8e0d9}
+.inventory-ui{width:75%;height:67%;display:flex;background:#f8f6f1;box-shadow:0 16px 34px #433b3345;transform:rotate(-3deg)}.inv-sidebar{width:22%;background:#333936}.inv-main{padding:15px;flex:1}.inv-main>i{display:inline-block;width:25%;height:25px;background:#e8e5df;margin:0 5px 12px 0}.inv-grid{display:flex;gap:7px;margin-top:9px}.inv-grid b{height:70px;flex:1;background:#deded8;border:1px solid #d1d0c9}
+.firmware-code{font:clamp(9px,1vw,12px)/2 monospace;color:#d6d9d4;background:#252a27;padding:24px 28px;box-shadow:0 15px 30px #0005;transform:rotate(2deg)}.firmware-code span{color:#d6a17e}.firmware-code small{color:#98a99c}
+.visual-tag{position:absolute;left:18px;bottom:16px;font-size:8px;letter-spacing:.15em;text-transform:uppercase;color:#fff;background:#222b2acc;padding:8px 10px}
+.work-info{padding:22px 25px 25px}.work-info h3{font:500 22px "Playfair Display",serif;margin:0 0 7px;color:#fff}.work-info>span{display:block;font-size:9px;letter-spacing:.06em;color:#aaa6a0}.work-info p{font-size:11px;line-height:1.8;color:#aaa6a0;margin:14px 0 0;max-width:460px}
+.reveal{opacity:0;transform:translateY(42px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}.reveal.is-visible{opacity:1;transform:translateY(0)}.work-column .work-card:nth-child(2){transition-delay:.12s}.work-column-offset .work-card:nth-child(2){transition-delay:.18s}
+@media(max-width:760px){.work-showcase{padding:60px 7%}.work-heading{display:block;margin-bottom:30px}.work-heading>p{margin-top:15px}.work-masonry{grid-template-columns:1fr;gap:24px}.work-column-offset{padding-top:0}.work-visual,.work-column-offset .work-visual{height:245px}.work-info{padding:19px}.reveal{transform:translateY(25px)}}
+
+
+.profile-hero{padding:76px 9% 78px;display:grid;grid-template-columns:.78fr 1.22fr;gap:8%;align-items:center}
+.profile-photo-frame{background:#e4dfd8;padding:15px;position:relative;transform:rotate(-1.2deg);max-width:360px;width:100%;box-shadow:0 14px 34px #3e342a12}
+.profile-photo{height:410px;background:linear-gradient(145deg,#c9c0b7,#e7e1da);position:relative;overflow:hidden;display:flex;align-items:end;justify-content:center}
+.profile-photo:before{content:"";position:absolute;width:40%;height:35%;top:15%;left:30%;border-radius:50%;background:#927f72;box-shadow:0 0 0 13px #d5c9be}
+.profile-photo:after{content:"";position:absolute;width:86%;height:48%;bottom:-12%;left:7%;border-radius:48% 48% 0 0;background:#77695f}
+.profile-photo span{position:relative;z-index:2;color:#fff;font-size:9px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px}
+.photo-label{font:13px "Playfair Display",serif;padding:13px 5px 2px;text-align:center;color:#5d5750}
+.profile-intro .eyebrow{color:var(--accent);margin:0 0 16px}
+.profile-intro h1{font:400 clamp(38px,4.7vw,59px)/1.12 "Playfair Display",serif;letter-spacing:-.04em;margin:0 0 15px}
+.profile-intro h1 i{color:var(--accent);font-weight:400}
+.profile-role{font-size:11px;letter-spacing:.06em;line-height:1.8;color:#57534e;font-weight:600;margin:0 0 17px}
+.profile-summary{font-size:12px;line-height:1.9;color:var(--muted);margin:0 0 18px}
+.profile-contact,.profile-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 13px;font-size:10px}.profile-contact a,.profile-links a{color:var(--ink);text-decoration:none;border-bottom:1px solid #cfc7bd;padding-bottom:3px}.profile-links{margin-top:16px;gap:20px}.profile-links a{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.experience-list{border-top:1px solid var(--line)}.experience-item{display:grid;grid-template-columns:180px 1fr;gap:35px;padding:28px 0;border-bottom:1px solid var(--line)}.experience-date,.education-date{font-size:10px;letter-spacing:.08em;color:var(--accent);padding-top:5px}.experience-content h3,.education-list h3{font:500 21px "Playfair Display",serif;margin:0 0 7px}.company{font-size:11px;color:#5c5852;margin:0 0 15px}.company span,.education-list p span{color:var(--muted)}.experience-content ul{padding-left:17px;margin:0}.experience-content li{font-size:11px;line-height:1.85;color:var(--muted);padding-left:4px;margin:0 0 9px}
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.skill-group{padding:21px 23px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.skill-group h3{font:500 17px "Playfair Display",serif;margin:0 0 9px}.skill-group p{font-size:11px;line-height:1.8;color:var(--muted);margin:0}
+.education-list{border-top:1px solid var(--line)}.education-list article{display:grid;grid-template-columns:180px 1fr;gap:35px;padding:25px 0;border-bottom:1px solid var(--line)}.education-list p{font-size:11px;color:#5c5852;margin:0}
+@media(max-width:760px){.profile-hero{grid-template-columns:1fr;padding:55px 8%;gap:38px}.profile-photo-frame{max-width:330px;margin:auto}.profile-photo{height:340px}.experience-item,.education-list article{grid-template-columns:1fr;gap:10px}.skills-grid{grid-template-columns:1fr}.profile-intro h1{font-size:43px}}
+
+
+/* Creative editorial experience timeline */
+.resume-section{position:relative;background:#f3f0eb;padding-top:76px;padding-bottom:82px}
+.resume-section .section-top{align-items:end;margin-bottom:42px}
+.resume-section .section-title{max-width:480px}
+.experience-list{position:relative;border:0;display:grid;gap:18px}
+.experience-list:before{content:"";position:absolute;left:178px;top:25px;bottom:25px;width:1px;background:#d8cfc5}
+.experience-item{position:relative;display:grid;grid-template-columns:150px 1fr;gap:58px;padding:0;border:0}
+.experience-date{position:relative;text-align:right;padding:25px 0 0;color:#9a6f57;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.experience-date:after{content:"";position:absolute;right:-34px;top:29px;width:9px;height:9px;border-radius:50%;background:#a77b62;border:4px solid #f3f0eb;box-shadow:0 0 0 1px #a77b62}
+.experience-content{background:#fffefa;padding:25px 30px 26px;position:relative;border:1px solid #e9e3db;box-shadow:0 9px 25px #4a40350a;transition:transform .25s ease,box-shadow .25s ease}
+.experience-content:hover{transform:translateY(-3px);box-shadow:0 15px 32px #4a403514}
+.experience-content:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#b68a70}
+.experience-item:first-child .experience-content{background:#242423;color:#f8f5ef;border-color:#242423}
+.experience-item:first-child .experience-content:before{background:#d2a58a}
+.experience-item:first-child .experience-content h3{color:#fff}
+.experience-item:first-child .company{color:#d2c9bf}
+.experience-item:first-child .company span{color:#aaa39a}
+.experience-item:first-child .experience-content li{color:#c4beb6}
+.experience-item:first-child .experience-content li::marker{color:#d2a58a}
+.experience-content h3{font-size:23px;line-height:1.25}
+.experience-content ul{columns:1}
+.experience-content li{margin-bottom:10px}
+@media(max-width:760px){
+.resume-section{padding-top:58px;padding-bottom:60px}
+.experience-list{gap:14px}
+.experience-list:before{left:5px;top:12px;bottom:12px}
+.experience-item{grid-template-columns:1fr;gap:0;padding-left:25px}
+.experience-date{text-align:left;padding:0 0 9px}
+.experience-date:after{left:-24px;right:auto;top:1px}
+.experience-content{padding:21px 20px}
+.experience-content h3{font-size:21px}
+}
+
+
+/* Project detail modal — editorial case-study treatment */
+.project-trigger{cursor:pointer;outline:none}
+.project-trigger:focus-visible{outline:2px solid #c49a7d;outline-offset:5px}
+.project-trigger .work-visual{transition:filter .25s ease}
+.project-trigger:hover .work-visual{filter:brightness(1.06)}
+.project-trigger .work-info:after{content:"EXPLORE PROJECT ↗";display:inline-block;margin-top:17px;color:#d0a88d;font-size:8px;letter-spacing:.16em}
+.project-modal{position:fixed;inset:0;z-index:1000;background:#171717c9;display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s ease}
+.project-modal.is-open{opacity:1;visibility:visible}
+.modal-panel{position:relative;width:min(900px,94vw);max-height:min(780px,92vh);overflow:auto;background:#faf8f0;color:#1c252a;border:1px solid #1d2427;box-shadow:9px 10px 0 #c8bda7;transform:translateY(18px) scale(.985);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.project-modal.is-open .modal-panel{transform:translateY(0) scale(1)}
+.modal-top{display:flex;justify-content:space-between;align-items:center;padding:25px 30px 0}
+.modal-pagination{display:flex;align-items:center;gap:14px}
+.modal-pagination button,.modal-close{width:38px;height:38px;border:1px solid #d9d4c9;background:transparent;color:#20282d;font:20px "DM Sans",sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.modal-pagination button:hover,.modal-close:hover{background:#20282d;color:#fff}
+.modal-pagination span{font-size:10px;letter-spacing:.12em;color:#5e6669}
+.modal-close{font-size:25px;width:42px;height:42px;border-color:#20282d}
+.modal-content{padding:48px 7% 58px}
+.modal-kicker{font-size:10px;letter-spacing:.18em;font-weight:700;color:#536773;margin:0 0 12px}
+.modal-content h2{font:700 clamp(28px,4vw,43px)/1.15 "DM Sans",sans-serif;letter-spacing:-.045em;margin:0 0 13px;color:#172128}
+.modal-meta{font-size:11px;color:#66747a;margin:0 0 28px}
+.modal-content ul{padding-left:20px;margin:0 0 28px;max-width:760px}
+.modal-content li{font:400 clamp(14px,1.7vw,17px)/1.75 "Playfair Display",serif;color:#41474a;padding-left:3px;margin:0 0 13px}
+.modal-content li::marker{color:#526c7b}
+.modal-tags{display:flex;flex-wrap:wrap;gap:8px}
+.modal-tags span{background:#d8cbb0;color:#33332f;padding:8px 11px;font-size:9px;letter-spacing:.02em}
+body.modal-locked{overflow:hidden}
+@media(max-width:600px){.project-modal{padding:12px}.modal-panel{width:100%;max-height:94vh;box-shadow:5px 6px 0 #c8bda7}.modal-top{padding:16px 16px 0}.modal-content{padding:35px 23px 35px}.modal-content h2{font-size:29px}.modal-content li{font-size:14px}.modal-pagination{gap:8px}.modal-pagination button{width:34px;height:34px}}
+
+
+.visual-config{background:linear-gradient(135deg,#d8dedb,#b8c7c0)}
+.config-window{width:78%;height:72%;background:#f9f8f3;box-shadow:0 17px 34px #38463f40;transform:rotate(-2deg);border:1px solid #c5ccc5}
+.config-titlebar{height:29px;background:#343c39;display:flex;align-items:center;gap:5px;padding:0 9px}
+.config-titlebar i{width:5px;height:5px;border-radius:50%;background:#c6b69b}
+.config-titlebar b{font:6px "DM Sans",sans-serif;letter-spacing:.12em;color:#f4f1e9;margin-left:8px}
+.config-layout{display:flex;height:calc(100% - 29px)}
+.config-nav{width:22%;background:#e7e9e3;padding:15px 8px;display:flex;flex-direction:column;gap:11px}
+.config-nav i{height:5px;background:#bdc8bf}
+.config-fields{padding:13px 15px;flex:1;display:flex;flex-direction:column;gap:6px}
+.config-fields b{height:5px;width:34%;background:#858f87;margin-top:2px}
+.config-fields>i{height:13px;border:1px solid #d9ddd7;background:#fff}
+.config-action{margin-top:auto;background:#8b9c8f;color:white;text-align:center;padding:7px;font:6px "DM Sans",sans-serif;letter-spacing:.1em}
+
+.hero-image {
+    position: relative;
+    overflow: hidden;
+    height: clamp(260px, 38vw, 490px);
+}
+
+.hero-image::before,
+.hero-image::after {
+    display: none;
+}
+
+.hero-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    z-index: 1;
+}
+
+.hero-image .image-caption,
+.hero-image .image-note {
+    z-index: 2;
+}
+
+</style></head>
+<body><div class="outer"><main class="site">
+<header><div class="logo">KAJAL SHRIVASTAVA <small> / SOFTWARE ENGINEER</small></div><nav><a href="#home">Home</a><a href="#about">About</a><a href="#portfolio">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+<section class="profile-hero" id="home">
+<div class="profile-photo-frame"><div class="profile-photo"><span><img src="images/kajal.jpeg" alt="Kajal Shrivastava"></span></div><div class="photo-label">Kajal Shrivastava · Software Engineer</div></div>
+<div class="profile-intro" id="about"><p class="eyebrow">About me · Fairmont, West Virginia</p><h1>Hi, I’m Kajal.<br><i>I build technology that works.</i></h1>
+<p class="profile-role">Software Developer / Software Engineer<br>End-to-End SCADA & IoT Systems</p>
+<p class="profile-summary">Software Developer/Engineer with hands-on ownership of complete SCADA and IoT solutions for water and wastewater systems. I build products end-to-end — from frontend interfaces to middleware and databases — and develop Embedded C firmware for field devices. I enjoy creating reliable, user-focused systems that improve efficiency, visibility, and operational uptime.</p>
+<div class="profile-contact"><a href="mailto:kajalshrivastava27@gmail.com">kajalshrivastava27@gmail.com</a><span>·</span><a href="tel:+12395448783">(239) 544-8783</a></div>
+<div class="profile-links"><a href="https://www.linkedin.com/in/kajal-shrivastava-aa72a41ab/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/KajuShrivastava" target="_blank" rel="noopener">GitHub ↗</a><a href="https://bold.pro/my/kajal-shrivastava" target="_blank" rel="noopener">Resume ↗</a></div>
+</div></section>
+<section class="section resume-section" id="experience">
+<div class="section-top"><div><p class="eyebrow">02 / Career</p><h2 class="section-title">Experience</h2></div><p class="section-desc">Building software, connected devices, and practical systems across industry and education.</p></div>
+<div class="experience-list">
+<article class="experience-item"><div class="experience-date">09/2024 — Present</div><div class="experience-content"><h3>Software Engineer</h3><p class="company">Extreme Endeavors <span>· Fairmont, WV</span></p>
+<ul>
+<li>Own end-to-end development of SCADA systems for water and wastewater applications, building frontend interfaces with HTML, CSS, and JavaScript, C#/.NET middleware, and MySQL database layers. Contribute to solutions that improve system reliability and reduce downtime by approximately 30%.</li>
+<li>Built and enhanced a task management application in Eemacs.KpiWeb using C#/.NET, JavaScript, MySQL, and FullCalendar. Implemented Daily, All, and Completed filtering; task creation, editing, moving, and resizing; priority ordering; user-specific colors; date-based filtering; and a sticky-note feature.</li>
+<li>Worked on work order management workflows within the ERP system, supporting the lifecycle from New/Not Assigned through Assigned and In Progress, Completed, Ready to Be Billed, Completed – Non Billable, and Archived.</li>
+<li>Automated IoT device configuration and designed an intuitive Chimpware-based UI, replacing manual JSON updates with self-check and update workflows. Reduced setup time by approximately 40%, reduced configuration errors by approximately 25%, and enabled non-technical users to configure field devices without hand-editing JSON.</li>
+<li>Programmed and improved Embedded C firmware for Vibration Monitor, Single Node, and Cave board devices, strengthening firmware reliability and measurement/data accuracy while enabling stable two-way communication and real-time vibration visualization for predictive maintenance.</li>
+<li>Integrated and calibrated pH, chlorine, and turbidity sensors over Modbus RS485 to support accurate field data collection; created Visio drawings for site documentation and deployments.</li>
+</ul></div></article>
+<article class="experience-item"><div class="experience-date">01/2023 — 12/2023</div><div class="experience-content"><h3>Graduate Teaching Assistant — Analysis of Algorithms & Introduction to Database</h3><p class="company">Cleveland State University <span>· Cleveland, OH</span></p><ul><li>Supported lesson planning, grading, and assessments for core computer science courses while fostering a positive learning environment for more than 120 students.</li></ul></div></article>
+<article class="experience-item"><div class="experience-date">03/2021 — 08/2022</div><div class="experience-content"><h3>Software Engineer / Project Engineer</h3><p class="company">Wipro Limited <span>· Greater Noida, India</span></p><ul><li>Led middleware API development for Telenor (Grameenphone) Android applications using Java, Spring Boot, REST, and PostgreSQL, improving data transfer efficiency by 20% and reducing response time by 15%.</li><li>Strengthened quality through unit testing and CI/CD code optimization, reducing post-release issues by 30% and improving system efficiency by 12%.</li><li>Produced LLD/HLD documentation and managed SDLC and debugging activities, cutting development time by 25%, improving performance by 18%, and reducing deployment-related issues by 5%.</li></ul></div></article>
+</div></section>
+<div class="hero-image"><img src="images/kj.jpeg" alt="Selected work by Kajal"><span class="image-caption">Kajal Shrivastava · Selected work & ideas</span><span class="image-note">Technology with purpose.</span></div>
+<section class="intro-strip"><p class="eyebrow">A thoughtful approach to technology</p><h2>Good ideas deserve<br>to become useful things.</h2><p>From software applications that simplify everyday workflows to embedded systems that help devices do meaningful work, I enjoy creating solutions that are practical, reliable, and easy to use.</p></section>
+<section class="work-showcase" id="portfolio">
+<div class="work-heading"><div><p class="eyebrow">01 / Selected projects</p><h2>Work that speaks<br>for itself.</h2></div><p>Scroll to explore a selection of software, connected systems, and tools I’ve helped bring to life.</p></div>
+<div class="work-masonry">
+<div class="work-column">
+<article class="work-card reveal project-trigger" role="button" tabindex="0" aria-haspopup="dialog" aria-label="View project details: SCADA Monitoring" data-project="0"><div class="work-visual visual-scada"><div class="screen-ui"><div class="ui-top"></div><div class="ui-stats"><i></i><i></i><i></i></div><div class="ui-graph"></div><div class="ui-bottom"><i></i><i></i><i></i></div></div><span class="visual-tag">01 / Monitoring</span></div><div class="work-info"><h3>SCADA Monitoring</h3><span>Industrial software · Web development</span><p>Clear monitoring experiences for water and wastewater systems, bringing operational data into one useful view.</p></div></article>
+<article class="work-card reveal project-trigger" role="button" tabindex="0" aria-haspopup="dialog" aria-label="View project details: IoT Device & Inventory Tracker" data-project="1"><div class="work-visual visual-inventory"><div class="inventory-ui"><div class="inv-sidebar"></div><div class="inv-main"><i></i><i></i><i></i><div class="inv-grid"><b></b><b></b><b></b></div></div></div><span class="visual-tag">03 / Operations</span></div><div class="work-info"><h3>IoT Device & Inventory Tracker</h3><span>Product thinking · Web application</span><p>A single place to follow device inventory, project locations, build stages, and documentation.</p></div></article>
+</div>
+<div class="work-column work-column-offset">
+<article class="work-card reveal project-trigger" role="button" tabindex="0" aria-haspopup="dialog" aria-label="View project details: Task & Work Order Software" data-project="2"><div class="work-visual visual-tasks"><div class="task-ui"><div class="task-head"></div><div class="task-line"><i></i><b></b><em></em></div><div class="task-line"><i></i><b></b><em></em></div><div class="task-line"><i></i><b></b><em></em></div><div class="task-line"><i></i><b></b><em></em></div></div><span class="visual-tag">02 / Workflow</span></div><div class="work-info"><h3>Task & Work Order Software</h3><span>Full-stack development</span><p>Internal tools for managing tasks, calendars, assignments, and work orders — keeping everyday work organized and visible.</p></div></article>
+<article class="work-card reveal project-trigger" role="button" tabindex="0" aria-haspopup="dialog" aria-label="View project details: Embedded & Firmware" data-project="3"><div class="work-visual visual-firmware"><div class="firmware-code"><span>void</span> device_init() {<br>&nbsp; configure_inputs();<br>&nbsp; start_monitoring();<br>&nbsp; <span>return</span> STATUS_OK;<br>}<br><small>// build · test · refine</small></div><span class="visual-tag">04 / Embedded</span></div><div class="work-info"><h3>Embedded & Firmware</h3><span>Embedded C · IoT devices</span><p>Firmware development and debugging for microcontroller-based devices, sensors, inputs, and outputs.</p></div></article>
+<article class="work-card reveal project-trigger" role="button" tabindex="0" aria-haspopup="dialog" aria-label="View project details: Device Configuration Software" data-project="4"><div class="work-visual visual-config"><div class="config-window"><div class="config-titlebar"><i></i><i></i><i></i><b>DEVICE CONFIGURATION</b></div><div class="config-layout"><div class="config-nav"><i></i><i></i><i></i><i></i></div><div class="config-fields"><b></b><i></i><b></b><i></i><b></b><i></i><div class="config-action">SAVE CONFIGURATION</div></div></div></div><span class="visual-tag">05 / Configuration</span></div><div class="work-info"><h3>Device Configuration Software</h3><span>IoT configuration · User experience</span><p>A simpler way to configure, validate, and update connected field devices without manually editing JSON files.</p></div></article>
+</div>
+</div>
+</section>
+
+<div class="project-modal" id="projectModal" aria-hidden="true">
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-top">
+      <div class="modal-pagination"><button type="button" id="modalPrev" aria-label="Previous project">←</button><span id="modalCount">01 / 04</span><button type="button" id="modalNext" aria-label="Next project">→</button></div>
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">×</button>
+    </div>
+    <div class="modal-content">
+      <p class="modal-kicker" id="modalKicker">SCADA · END-TO-END</p>
+      <h2 id="modalTitle">Complete SCADA Platform</h2>
+      <p class="modal-meta" id="modalMeta">Software Engineer · 09/2024 – Current</p>
+      <ul id="modalBullets"></ul>
+      <div class="modal-tags" id="modalTags"></div>
+    </div>
+  </div>
+</div>
+
+<section class="quote"><p class="eyebrow">A little about how I think</p><blockquote>“The best solutions aren’t just clever. They make something complicated feel simple.”</blockquote><p>My approach to building technology</p></section>
+<section class="section" id="skills"><div class="section-top"><div><p class="eyebrow">03 / Technical toolkit</p><h2 class="section-title">Skills & technologies</h2></div><p class="section-desc">A broad toolkit across application development, databases, embedded systems, and modern development workflows.</p></div>
+<div class="skills-grid">
+<div class="skill-group"><h3>Programming & Frameworks</h3><p>C#, ASP.NET, .NET, Java, Spring Boot</p></div>
+<div class="skill-group"><h3>Web & Frontend</h3><p>HTML, CSS, JavaScript</p></div>
+<div class="skill-group"><h3>Databases</h3><p>MySQL, SQL, PostgreSQL, SQLite3</p></div>
+<div class="skill-group"><h3>Embedded & IoT</h3><p>Embedded C, PIC32/PIC18, firmware development, sensor integration, Single Node, Vibration Monitor, Cave boards, Modbus RS485</p></div>
+<div class="skill-group"><h3>Tools & Platforms</h3><p>Visual Studio, MPLAB X IDE, Git/GitHub, Postman, STS, Visio, Adobe Tools</p></div>
+<div class="skill-group"><h3>AI & Productivity Tools</h3><p>ChatGPT, Gemini, Claude, OpenCode</p></div>
+<div class="skill-group"><h3>Additional</h3><p>REST APIs, JSON, Swagger, JUnit, Python, Django, TCP/IP</p></div>
+</div></section>
+<section class="section" id="education"><div class="section-top"><div><p class="eyebrow">04 / Education</p><h2 class="section-title">Education</h2></div></div>
+<div class="education-list"><article><div class="education-date">May 2024</div><div><h3>Master of Science, Computer Science</h3><p>Cleveland State University <span>· GPA: 3.89</span></p></div></article><article><div class="education-date">July 2020</div><div><h3>Bachelor of Engineering, Computer Science and Engineering</h3><p>Mahakal Institute of Technology <span>· GPA: 8.45/10</span></p></div></article></div>
+</section>
+<section class="contact" id="contact"><p class="eyebrow">04 / Contact</p><h2>Have a project, an idea, or an interesting problem?</h2><p>Fairmont, WV 26554 · (239) 544-8783 · I’d love to hear from you.</p><a href="mailto:kajalshrivastava27@gmail.com">kajalshrivastava27@gmail.com&nbsp; ↗</a></section>
+<footer><span>© 2026 Kajal Shrivastava · Fairmont, WV</span><span><a href="https://www.linkedin.com/in/kajal-shrivastava-aa72a41ab/">LinkedIn</a><a href="https://github.com/KajuShrivastava">GitHub</a></span></footer>
+</main></div>
+<script>
+(() => {
+  const cards = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    cards.forEach(card => card.classList.add('is-visible'));
+    return;
+  }
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.14, rootMargin: '0px 0px -35px 0px' });
+  cards.forEach(card => observer.observe(card));
+})();
+</script>
+
+
+<script>
+(() => {
+  const projects = [
+    {
+      kicker: "SCADA · END-TO-END",
+      title: "Complete SCADA Platform",
+      meta: "Extreme Endeavors · 09/2024 – Current",
+      bullets: [
+        "Developed and enhanced SCADA solutions for water and wastewater applications, spanning frontend interfaces (HTML, CSS, JavaScript), C#/.NET middleware, and MySQL database layers.",
+        "Integrated and calibrated pH, chlorine, and turbidity sensors over Modbus RS485 to support accurate field data collection.",
+        "Contributed to improved system reliability and reduced downtime by approximately 30%.",
+        "Created Visio drawings for site documentation and deployments."
+      ],
+      tags: ["HTML", "CSS", "JavaScript", "C# / .NET", "MySQL", "Modbus RS485"]
+    },
+    {
+      kicker: "OPERATIONS · WEB APPLICATION",
+      title: "IoT Device & Inventory Tracker",
+      meta: "Internal product · Project and device operations",
+      bullets: [
+        "Created a project-focused tracker for following IoT devices across locations, including tank sites and booster stations.",
+        "Organized device progress through clear build and testing stages, from not started and on order through assembly, testing, and completion.",
+        "Brought project checklists, device tracking, and project documentation into one practical workspace.",
+        "Designed the experience to make inventory status and next steps easier to see at a glance."
+      ],
+      tags: ["HTML", "CSS", "JavaScript", "Bootstrap", "UI design", "Inventory workflows"]
+    },
+    {
+      kicker: "FULL-STACK · BUSINESS WORKFLOWS",
+      title: "Task & Work Order Software",
+      meta: "Extreme Endeavors · Internal ERP applications",
+      bullets: [
+        "Built and enhanced a task management application using C#/.NET, JavaScript, MySQL, and FullCalendar.",
+        "Implemented Daily, All, and Completed views, date-based filtering, task creation and editing, calendar move and resize actions, and priority ordering.",
+        "Added user-specific calendar colors and an in-page sticky note for capturing quick thoughts and work items.",
+        "Worked on ERP work-order lifecycle workflows covering assignment, in-progress work, completion, billing readiness, non-billable completion, and archiving."
+      ],
+      tags: ["C#", "ASP.NET", "JavaScript", "MySQL", "FullCalendar", "ERP"]
+    },
+    {
+      kicker: "EMBEDDED · IOT DEVICES",
+      title: "Embedded Firmware Development",
+      meta: "Extreme Endeavors · Connected field devices",
+      bullets: [
+        "Programmed and improved Embedded C firmware for Single Node, Vibration Monitor, and Cave board devices.",
+        "Worked with microcontroller peripherals, sensor inputs, device communication, and firmware behavior to support dependable field operation.",
+        "Improved measurement and data reliability while supporting stable two-way communication.",
+        "Worked on real-time vibration data visualization for predictive maintenance use cases, with testing and debugging throughout development."
+      ],
+      tags: ["Embedded C", "PIC32 / PIC18", "Firmware", "IoT", "Modbus", "Testing & debugging"]
+    },
+    {
+      kicker: "IOT · DEVICE CONFIGURATION",
+      title: "Device Configuration Software",
+      meta: "Extreme Endeavors · Configuration tools",
+      bullets: [
+        "Worked on an intuitive configuration interface for connected field devices, making setup and updates easier to manage.",
+        "Replaced error-prone manual JSON editing with guided configuration, validation, and self-check/update workflows.",
+        "Helped reduce device setup time by approximately 40% and configuration errors by approximately 25%.",
+        "Designed the workflow so non-technical users can configure devices more reliably without needing to edit configuration files by hand."
+      ],
+      tags: ["Chimpware", "JavaScript", "JSON", "IoT", "Device configuration", "Validation"]
+    }
+  ];
+  const modal = document.getElementById('projectModal');
+  if (!modal) return;
+  const title = document.getElementById('modalTitle');
+  const kicker = document.getElementById('modalKicker');
+  const meta = document.getElementById('modalMeta');
+  const bullets = document.getElementById('modalBullets');
+  const tags = document.getElementById('modalTags');
+  const count = document.getElementById('modalCount');
+  const triggers = [...document.querySelectorAll('.project-trigger')];
+  let active = 0;
+  let lastTrigger = null;
+  function render(index) {
+    active = (index + projects.length) % projects.length;
+    const project = projects[active];
+    kicker.textContent = project.kicker;
+    title.textContent = project.title;
+    meta.textContent = project.meta;
+    count.textContent = String(active + 1).padStart(2, '0') + ' / ' + String(projects.length).padStart(2, '0');
+    bullets.replaceChildren(...project.bullets.map(line => {
+      const li = document.createElement('li');
+      li.textContent = line;
+      return li;
+    }));
+    tags.replaceChildren(...project.tags.map(tag => {
+      const span = document.createElement('span');
+      span.textContent = tag;
+      return span;
+    }));
+  }
+  function open(index, trigger) {
+    lastTrigger = trigger || document.activeElement;
+    render(index);
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-locked');
+    document.getElementById('modalClose').focus();
+  }
+  function close() {
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-locked');
+    if (lastTrigger) lastTrigger.focus();
+  }
+  triggers.forEach((trigger, index) => {
+    trigger.addEventListener('click', () => open(index, trigger));
+    trigger.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        open(index, trigger);
+      }
+    });
+  });
+  document.getElementById('modalPrev').addEventListener('click', () => render(active - 1));
+  document.getElementById('modalNext').addEventListener('click', () => render(active + 1));
+  document.getElementById('modalClose').addEventListener('click', close);
+  modal.addEventListener('click', event => { if (event.target === modal) close(); });
+  document.addEventListener('keydown', event => {
+    if (!modal.classList.contains('is-open')) return;
+    if (event.key === 'Escape') close();
+    if (event.key === 'ArrowLeft') render(active - 1);
+    if (event.key === 'ArrowRight') render(active + 1);
+  });
+})();
+</script>
+
+</body></html>
